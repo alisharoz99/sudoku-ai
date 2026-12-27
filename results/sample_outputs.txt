@@ -1,0 +1,120 @@
+$ python main.py solve samples/hard.txt
+. 3 . | 2 5 . | . 4 .
+4 . 8 | . . . | . . .
+. . . | . 4 9 | . . 5
+------+-------+------
+. . 3 | . . 6 | . . .
+. . . | 7 . . | 1 . .
+. . . | 5 9 . | . . .
+------+-------+------
+. . . | 1 2 . | 8 . 9
+. 2 . | . . 4 | 6 3 .
+. 1 . | . . 3 | 5 . . 
+
+6 3 9 | 2 5 1 | 7 4 8
+4 5 8 | 3 6 7 | 9 1 2
+1 7 2 | 8 4 9 | 3 6 5
+------+-------+------
+5 8 3 | 4 1 6 | 2 9 7
+2 9 4 | 7 3 8 | 1 5 6
+7 6 1 | 5 9 2 | 4 8 3
+------+-------+------
+3 4 6 | 1 2 5 | 8 7 9
+8 2 5 | 9 7 4 | 6 3 1
+9 1 7 | 6 8 3 | 5 2 4
+
+status=solved nodes=55 time=0.0003s
+
+$ python main.py hint samples/easy.txt
+. 3 9 | 2 5 . | . 4 .
+4 5 8 | . . . | 9 1 2
+1 . 2 | . 4 9 | . . 5
+------+-------+------
+. . 3 | 4 1 6 | 2 . .
+. . . | 7 . 8 | 1 . .
+. . . | 5 9 2 | 4 8 .
+------+-------+------
+. . . | 1 2 . | 8 . 9
+. 2 . | 9 . 4 | 6 3 .
+9 1 7 | . 8 3 | 5 . 4 
+
+Hint: put 7 at R1C7. Naked single: 7 is the only value left for R1C7.
+
+$ python main.py explain samples/medium.txt
+. 3 9 | 2 5 . | . 4 .
+4 5 8 | . . . | 9 . 2
+1 . . | . 4 9 | . . 5
+------+-------+------
+. . 3 | . . 6 | . . .
+. . . | 7 . . | 1 . .
+. . . | 5 9 . | 4 . .
+------+-------+------
+. . . | 1 2 . | 8 . 9
+. 2 . | . . 4 | 6 3 .
+9 1 . | . . 3 | 5 . 4 
+
+Naked single: 7 is the only value left for R1C7.
+Naked single: 6 is the only value left for R1C1.
+Naked single: 7 is the only value left for R3C2.
+Naked single: 2 is the only value left for R3C3.
+Naked single: 3 is the only value left for R3C7.
+Naked single: 2 is the only value left for R4C7.
+Naked single: 7 is the only value left for R7C8.
+Naked single: 5 is the only value left for R7C6.
+Naked single: 3 is the only value left for R7C1.
+Naked single: 1 is the only value left for R8C9.
+Naked single: 8 is the only value left for R1C9.
+Naked single: 1 is the only value left for R1C6.
+Naked single: 7 is the only value left for R2C6.
+Naked single: 6 is the only value left for R3C8.
+Naked single: 1 is the only value left for R2C8.
+Naked single: 8 is the only value left for R3C4.
+Naked single: 4 is the only value left for R4C4.
+Naked single: 7 is the only value left for R4C9.
+Naked single: 8 is the only value left for R6C8.
+Naked single: 6 is the only value left for R6C2.
+Naked single: 2 is the only value left for R6C6.
+Naked single: 8 is the only value left for R5C6.
+Naked single: 1 is the only value left for R4C5.
+Naked single: 3 is the only value left for R5C5.
+Naked single: 6 is the only value left for R2C5.
+Naked single: 3 is the only value left for R2C4.
+Naked single: 6 is the only value left for R5C9.
+Naked single: 7 is the only value left for R6C1.
+Naked single: 1 is the only value left for R6C3.
+Naked single: 3 is the only value left for R6C9.
+Naked single: 4 is the only value left for R7C2.
+Naked single: 9 is the only value left for R5C2.
+Naked single: 8 is the only value left for R4C2.
+Naked single: 5 is the only value left for R4C1.
+Naked single: 9 is the only value left for R4C8.
+Naked single: 2 is the only value left for R5C1.
+Naked single: 4 is the only value left for R5C3.
+Naked single: 5 is the only value left for R5C8.
+Naked single: 6 is the only value left for R7C3.
+Naked single: 8 is the only value left for R8C1.
+Naked single: 9 is the only value left for R8C4.
+Naked single: 7 is the only value left for R8C5.
+Naked single: 5 is the only value left for R8C3.
+Naked single: 7 is the only value left for R9C3.
+Naked single: 6 is the only value left for R9C4.
+Naked single: 8 is the only value left for R9C5.
+Naked single: 2 is the only value left for R9C8.
+
+6 3 9 | 2 5 1 | 7 4 8
+4 5 8 | 3 6 7 | 9 1 2
+1 7 2 | 8 4 9 | 3 6 5
+------+-------+------
+5 8 3 | 4 1 6 | 2 9 7
+2 9 4 | 7 3 8 | 1 5 6
+7 6 1 | 5 9 2 | 4 8 3
+------+-------+------
+3 4 6 | 1 2 5 | 8 7 9
+8 2 5 | 9 7 4 | 6 3 1
+9 1 7 | 6 8 3 | 5 2 4
+
+Solved by logic alone.
+
+$ python main.py solve samples/invalid.txt
+Error: Puzzle breaks Sudoku rules (duplicate in a row, column or box)
+

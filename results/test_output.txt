@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+rootdir: /home/claude/p
+plugins: platformdirs-4.13.0
+collecting ... collected 13 items
+
+tests/test_puzzle.py::test_solver_returns_valid_solution[naive] PASSED   [  7%]
+tests/test_puzzle.py::test_solver_returns_valid_solution[csp] PASSED     [ 15%]
+tests/test_puzzle.py::test_solver_returns_valid_solution[bestfirst] PASSED [ 23%]
+tests/test_puzzle.py::test_solver_returns_valid_solution[cpsat] PASSED   [ 30%]
+tests/test_puzzle.py::test_rejects_bad_input PASSED                      [ 38%]
+tests/test_puzzle.py::test_unsolvable_puzzle[naive] PASSED               [ 46%]
+tests/test_puzzle.py::test_unsolvable_puzzle[csp] PASSED                 [ 53%]
+tests/test_puzzle.py::test_unsolvable_puzzle[bestfirst] PASSED           [ 61%]
+tests/test_puzzle.py::test_unsolvable_puzzle[cpsat] PASSED               [ 69%]
+tests/test_puzzle.py::test_node_limit_is_reported PASSED                 [ 76%]
+tests/test_puzzle.py::test_generator_is_unique_and_reproducible PASSED   [ 84%]
+tests/test_puzzle.py::test_hint_matches_solution PASSED                  [ 92%]
+tests/test_puzzle.py::test_rules_never_contradict_solution PASSED        [100%]
+
+============================== 13 passed in 0.76s ==============================
