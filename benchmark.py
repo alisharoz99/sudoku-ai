@@ -15,7 +15,7 @@ def main():
     sets = {lvl: [generate(lvl, s) for s in range(N)]
             for lvl in ("easy", "medium", "hard")}
     with open("samples/very_hard.txt") as f:
-        sets["very_hard"] = [parse(f.read())]
+        sets["very_hard"] = [parse(line) for line in f if line.strip()]
     rows, summary = [], [
         f"Node limit {LIMIT}. Python {platform.python_version()}. "
         "Node counts of cpsat are solver branches, not comparable with the others.",
