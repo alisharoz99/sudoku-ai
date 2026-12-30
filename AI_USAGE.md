@@ -17,3 +17,4 @@ Claude also wrote the naked pair rule, its test and the related document updates
 |---|---|---|---|
 | Faizan | Added Claude's naked pair rule and test, ran tests | Only 13 tests ran instead of 14 | Saved the test file; 14 passed |
 | Ali Shehroz | Ran the solver, tests and benchmark | None so far | None |
+| Kamil Amjad | Added Claude's very hard puzzles and test, ran tests and benchmark | None; 15 passed | None needed |
