@@ -30,6 +30,7 @@ def test_unsolvable_puzzle(method):
     assert solution is None and stats["status"] == "unsolvable"
 
 
+
 def test_node_limit_is_reported():
     assert solve(generate("hard", 1), "naive", limit=5)[1]["status"] == "limit"
 
@@ -57,3 +58,10 @@ def test_naked_pair_removes_candidates():
     cand = {0: [1, 2], 1: [1, 2], 2: [1, 2, 3]}
     assert remove_naked_pair(cand)
     assert cand[2] == [3]
+
+def test_very_hard_samples_have_one_solution():
+    with open("samples/very_hard.txt") as f:
+        puzzles = [parse(line) for line in f if line.strip()]
+    assert len(puzzles) == 3
+    for puzzle in puzzles:
+        assert count_solutions(puzzle) == 1
