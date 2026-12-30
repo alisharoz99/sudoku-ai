@@ -2,7 +2,7 @@ import pytest
 
 from puzzle.board import is_consistent, parse
 from puzzle.generator import count_solutions, generate
-from puzzle.logic import apply_rules, next_hint
+from puzzle.logic import apply_rules, next_hint, remove_naked_pair
 from puzzle.solvers import SOLVERS, solve
 
 
@@ -51,3 +51,9 @@ def test_rules_never_contradict_solution():
     solution, _ = solve(puzzle)
     final, _ = apply_rules(puzzle)
     assert all(f in (0, s) for f, s in zip(final, solution))
+
+
+def test_naked_pair_removes_candidates():
+    cand = {0: [1, 2], 1: [1, 2], 2: [1, 2, 3]}
+    assert remove_naked_pair(cand)
+    assert cand[2] == [3]
